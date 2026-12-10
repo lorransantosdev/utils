@@ -5,6 +5,8 @@ Agent Skills for Claude (Claude.ai, Claude Code and the API). Each folder is one
 | skill | what it does | downloads |
 |---|---|---|
 | [city-of-living-data](./city-of-living-data) | Turns a business, a SaaS or a system into a living 3D city where everything is clickable — monitor data, explain flows, present it on video. | ![downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/lorransantosdev/utils/main/stats/city-of-living-data.json) |
+| [no-claude-signature](./no-claude-signature) | Strips every Claude/Anthropic attribution from commits, PR bodies and changelogs so the history reads as your own work. | ![downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/lorransantosdev/utils/main/stats/no-claude-signature.json) |
+| [video-de-lancamento](./video-de-lancamento) | Premium launch videos (Apple/Linear level) for an app or feature: real interface, type on the beat, 16:9 and 9:16. | ![downloads](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/lorransantosdev/utils/main/stats/video-de-lancamento.json) |
 
 Download numbers per version and per week: [STATS.md](./STATS.md).
 

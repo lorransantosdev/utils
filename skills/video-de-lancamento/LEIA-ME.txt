@@ -1,0 +1,17 @@
+SKILL "VIDEO DE LANCAMENTO" — por Matheus Gobbi (@matheusgobbi)
+
+Como instalar (2 minutos):
+1. Instale o Claude Code: https://claude.com/product/claude-code
+   (o Claude instala o resto que precisar, como Node.js e ffmpeg, se voce deixar)
+2. Copie esta pasta "video-de-lancamento" para:
+   Mac/Linux:  ~/.claude/skills/video-de-lancamento
+   Windows:    C:\Users\SEU_USUARIO\.claude\skills\video-de-lancamento
+   (crie a pasta "skills" se ela nao existir)
+3. Abra o Claude Code numa pasta vazia e peca, por exemplo:
+
+   "Faz um video de lancamento da minha feature [NOME]. Ela serve pra [O QUE FAZ].
+    Vou te mandar os prints do app, a musica e 2 videos de referencia que eu gosto."
+
+O Claude vai te fazer algumas perguntas, estudar as referencias e montar o video
+(usando HyperFrames, que ele instala sozinho). Feedback depois de cada versao:
+fale o que nao gostou que ele ajusta so aquilo.
